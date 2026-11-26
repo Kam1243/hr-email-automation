@@ -1,0 +1,25 @@
+{
+  "name": "hr-email-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kam1243/hr-email-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Kam1243/hr-email-automation/issues"
+  },
+  "homepage": "https://github.com/Kam1243/hr-email-automation#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "nodemailer": "^10.6.1"
+  },
+  "type": "commonjs"
+}
